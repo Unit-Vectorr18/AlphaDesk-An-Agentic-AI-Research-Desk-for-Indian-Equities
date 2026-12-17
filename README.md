@@ -33,3 +33,17 @@ Attention, multi-head attention, positional encoding, the encoder and decoder bl
   - Jay Alammar: The Illustrated Transformer: https://jalammar.github.io/illustrated-transformer/ (Must-read. A visual, high-level walkthrough of the architecture. Read this first if you are short on time.)
   - Krish Naik: Transformer explained: https://www.youtube.com/watch?v=3bPhDUSAUYI (A single video of about 5 hours covering the whole architecture. Use it instead of the CampusX series.)
   - Attention Is All You Need (Vaswani et al., 2017): https://arxiv.org/abs/1706.03762 (Must-read. The original paper that introduced the Transformer.)
+ 
+## Week 2
+
+### LangChain and RAG
+
+- *CampusX Video Series*
+  - https://www.youtube.com/playlist?list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0
+    - (Contains both LangChain and RAG. You don't need to go through everything for the time being. After going through the uploaded notebook and slides, if any concept is not clear, you can refer to the relevant video.)
+- *Alternative Resources:*
+  - GFG LangChain: https://www.geeksforgeeks.org/artificial-intelligence/introduction-to-langchain/
+    - (For revising the theoretical concepts after learning the complete theory.)
+  - GFG RAG: https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/
+    - (For revising the theoretical concepts after learning the complete theory.)
+  - Official LangChain Documentation: https://docs.langchain.com/oss/python/langchain/messages
